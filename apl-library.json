@@ -1,20 +1,20 @@
 {
-  "name": "jupysql_plugin",
-  "package": "jupysql-plugin",
-  "version": "1.0.0",
-  "title": "مكتبة jupysql_plugin — مكتبة jupysql_plugin للغة APL للغة APL",
-  "description": "مكتبة jupysql_plugin للغة APL. كلمات عربية للغة APL تلف حزمة jupysql_plugin.",
-  "entry": "jupysql_plugin_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jupysql-plugin"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jupysql_plugin"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jupysql_plugin"
+ "name": "jupysql_plugin",
+ "package": "jupysql-plugin",
+ "version": "1.0.0",
+ "title": "مكتبة jupysql_plugin للغة APL",
+ "description": "مكتبة jupysql_plugin للغة APL. كلمات عربية للغة APL تلف حزمة jupysql_plugin.",
+ "entry": "jupysql_plugin_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jupysql-plugin"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jupysql_plugin"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jupysql_plugin"
 }
